@@ -12,6 +12,11 @@ general procedure is in the README's
 
 ## [Unreleased]
 
+## [1.3.1] - 2026-11-29
+
+**Upgrade:** update both scripts as described in the README. Running
+containers need no changes.
+
 ### Fixed
 
 - Runners recreated at the same moment could end up running but never
